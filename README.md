@@ -2,7 +2,6 @@
 
 A simple and interactive Task Management Board built using HTML, CSS, and JavaScript. This project allows users to organize tasks by dragging and dropping them between different workflow stages.
 
-![Project Screenshot](images/screenshot.png)
 
 ---
 
@@ -46,18 +45,12 @@ Task-Management-Board/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/task-management-board.git
+git https://github.com/Umamagesh121/task-management-board.git
 ```
 
 2. Open the project folder.
 
 3. Double-click `index.html` or open it in your browser.
-
----
-
-## 🌐 Live Demo
-
-https://yourusername.github.io/task-management-board/
 
 ---
 
@@ -82,10 +75,10 @@ Replace this image with your own project screenshot.
 
 **Magesh**
 
-GitHub: https://github.com/yourusername
+GitHub:(https://github.com/Umamagesh121)
 
-LinkedIn: https://linkedin.com/in/yourprofile
+LinkedIn: https://www.linkedin.com/posts/magesh15_
 
 ---
 
-⭐ If you found this project useful, please give it a Star!
+ If you found this project useful, please give it a Star!
